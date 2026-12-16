@@ -1,0 +1,15 @@
+// Module included in the following assemblies:
+//
+// * documentation/doc-Release_notes/master.adoc
+
+:_mod-docs-content-type: REFERENCE
+[id="ref_resolved-issues-2-11-9_{context}"]
+= Resolved issues 2.11.9
+
+[role="_abstract"]
+Review the resolved issues in this release of {project-short}.
+
+{project-short} 2.11.9 fixes the following CVEs:
+
+* link:https://access.redhat.com/security/cve/cve-2026-119789[CVE-2026-119789]
+* link:https://access.redhat.com/security/cve/cve-2026-139814[CVE-2026-139814]
